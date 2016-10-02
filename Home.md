@@ -20,3 +20,10 @@ The scripts are found in three directories.
 * missions : I generally create a mission file for each *type* of mission.
 
 To select the proper mission file you must tag the core part with the name of the mission. See example crafts for reference. (In a previous version i used two files, one more for launch vehicle, that is no longer needed).
+
+Rocket names obey to the following scheme:
+- Early sounding rockets: Astra
+- Earth related: Gaia
+- Moon: Selene
+- Venus: Adonis
+- Mars: Ares
