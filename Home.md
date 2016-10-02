@@ -14,7 +14,7 @@ ckan install kOS
 ```
 
 ## How to use
-The scripts are found in four directories.
+The scripts are found in three directories.
 * boot : The place for boot files.
 * lib : The main library scripts that mission files use.
 * missions : I generally create a mission file for each *type* of mission.
