@@ -12,3 +12,11 @@ ckan install RP-0
 ckan install SovietEnginePack
 ckan install kOS
 ```
+
+## How to use
+The scripts are found in four directories.
+* boot : The place for boot files.
+* lib : The main library scripts that mission files use.
+* missions : I generally create a mission file for each *type* of mission.
+
+To select the proper mission file you must tag the core part with the name of the mission. See example crafts for reference. (In a previous version i used two files, one more for launch vehicle, that is no longer needed).
